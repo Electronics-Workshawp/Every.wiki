@@ -1,6 +1,6 @@
 The Every library allows you to create a timer/scheduler for the Arduino platform. It allows you to trigger an action or function after a specific interval of time has passed. This is useful for scheduling tasks or creating timed events in an Arduino sketch.
 
-* The constructor, Every(unsigned long interval, char* unit), takes in an interval and a unit of time (microseconds, milliseconds, seconds, or minutes) and initializes the timer.
+* The constructor, Every(), takes in an interval and a unit of time (microseconds, milliseconds, seconds, or minutes) and initializes the timer.
 
 * The update() method should be called in the loop() function of the sketch to check if the interval has passed and trigger the action if necessary.
 
